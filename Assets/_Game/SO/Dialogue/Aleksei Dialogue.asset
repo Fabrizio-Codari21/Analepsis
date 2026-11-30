@@ -20,8 +20,101 @@ MonoBehaviour:
     Prefab: {fileID: 0}
     PrefabModificationsReferencedUnityObjects: []
     PrefabModifications: []
-    SerializationNodes: []
-  dialogueColor: {r: 0, g: 0, b: 0, a: 0}
+    SerializationNodes:
+    - Name: groups
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[GraphViewGroupData, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 2
+    - Name: 
+      Entry: 7
+      Data: 1|GraphViewGroupData, Assembly-CSharp
+    - Name: Title
+      Entry: 1
+      Data: Group
+    - Name: Position
+      Entry: 7
+      Data: UnityEngine.Rect, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 287
+    - Name: 
+      Entry: 4
+      Data: 249
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Elements
+      Entry: 7
+      Data: 2|System.Collections.Generic.List`1[[SerializableGuid, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 7
+      Data: 3|GraphViewGroupData, Assembly-CSharp
+    - Name: Title
+      Entry: 1
+      Data: Group
+    - Name: Position
+      Entry: 7
+      Data: UnityEngine.Rect, UnityEngine.CoreModule
+    - Name: 
+      Entry: 4
+      Data: 530
+    - Name: 
+      Entry: 4
+      Data: 278
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 4
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: Elements
+      Entry: 7
+      Data: 4|System.Collections.Generic.List`1[[SerializableGuid, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
+  dialogueColor: {r: 0.05660379, g: 0.054734796, b: 0.054734796, a: 0}
   startingNode:
     dialogueText: '*mumbling* Don''t interrupt me, please.'
     characterEmotion: 0
@@ -31,7 +124,7 @@ MonoBehaviour:
     responses:
     - rid: 6774952781063389271
     isRootNode: 1
-    editorPosition: {x: -122.70001, y: 89.60002}
+    editorPosition: {x: 203.32175, y: 81.945885}
     altDialoguePaths:
     - rid: 3046478928603512907
     guid:
@@ -49,7 +142,7 @@ MonoBehaviour:
     responses:
     - rid: 6774952781063389271
     isRootNode: 1
-    editorPosition: {x: -122.70001, y: 89.60002}
+    editorPosition: {x: 203.32175, y: 81.945885}
     altDialoguePaths:
     - rid: 3046478928603512907
     guid:
@@ -311,6 +404,7 @@ MonoBehaviour:
       Part4: 2257800816
     tag: 
   hiddenProof: 
+  StickyNotes: []
   references:
     version: 2
     RefIds:
@@ -360,7 +454,6 @@ MonoBehaviour:
         responseText: '[I guess we do.]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3968.5007, y: 200.00002}
@@ -370,7 +463,6 @@ MonoBehaviour:
         responseText: '[Have you noticed anything noteworthy?]'
         nextNode:
           rid: 767062219271962628
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3938.6248, y: 14.446425}
@@ -403,7 +495,6 @@ MonoBehaviour:
         responseText: '[How would you know?]'
         nextNode:
           rid: 3046478928603512909
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 5166.1025, y: 13.999999}
@@ -476,7 +567,6 @@ MonoBehaviour:
         responseText: '[Uh-huh... so...?]'
         nextNode:
           rid: 3046479087689794323
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 6531.9985, y: 5.0000534}
@@ -513,7 +603,6 @@ MonoBehaviour:
         responseText: '[You could go somewhere more private.] '
         nextNode:
           rid: 3046479050573086721
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 2509, y: 492.0616}
@@ -546,7 +635,6 @@ MonoBehaviour:
         responseText: '[<b>Chaos</b>? What do you mean?]'
         nextNode:
           rid: 3046479050573086723
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3767.0007, y: 455.3501}
@@ -584,7 +672,6 @@ MonoBehaviour:
         responseText: '[(What could those sounds be?)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 5057, y: 487}
@@ -617,7 +704,6 @@ MonoBehaviour:
         responseText: '[Of course. (You should have started there...)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 7375.9985, y: 14.000029}
@@ -627,10 +713,9 @@ MonoBehaviour:
         responseText: '[Oh... um... sorry, I''ll be leaving]'
         nextNode:
           rid: 6774952781063389272
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
-        editorPosition: {x: 270.3, y: 89.60002}
+        editorPosition: {x: 424.32175, y: 309.9459}
     - rid: 6774952781063389272
       type: {class: DialogueNode, ns: , asm: Assembly-CSharp}
       data:
@@ -666,7 +751,6 @@ MonoBehaviour:
         responseText: '[Working on what?]'
         nextNode:
           rid: 6774952781063389275
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 1348, y: 200}
@@ -676,7 +760,6 @@ MonoBehaviour:
         responseText: '[Distractions?]'
         nextNode:
           rid: 6774952781063389278
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 1348.0002, y: 524.1501}
@@ -713,7 +796,6 @@ MonoBehaviour:
         responseText: '[Uhm...]'
         nextNode:
           rid: 6774952781063389277
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 2509, y: 200}
@@ -773,7 +855,6 @@ MonoBehaviour:
         responseText: '[Did you see anyone do that here?]'
         nextNode:
           rid: 6774952781063389280
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 2509, y: 786.9034}
@@ -805,7 +886,6 @@ MonoBehaviour:
         responseText: '[(I might have to look into that...)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3639.395, y: 792}
@@ -815,7 +895,6 @@ MonoBehaviour:
         responseText: '[I''m an... investigator of sorts.]'
         nextNode:
           rid: 767062219271962624
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3233.6248, y: 14.446425}
@@ -825,7 +904,6 @@ MonoBehaviour:
         responseText: '[I''m just... wandering.]'
         nextNode:
           rid: 767062219271962625
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3235, y: 200}

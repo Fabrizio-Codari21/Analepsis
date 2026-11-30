@@ -20,7 +20,20 @@ MonoBehaviour:
     Prefab: {fileID: 0}
     PrefabModificationsReferencedUnityObjects: []
     PrefabModifications: []
-    SerializationNodes: []
+    SerializationNodes:
+    - Name: groups
+      Entry: 7
+      Data: 0|System.Collections.Generic.List`1[[GraphViewGroupData, Assembly-CSharp]],
+        mscorlib
+    - Name: 
+      Entry: 12
+      Data: 0
+    - Name: 
+      Entry: 13
+      Data: 
+    - Name: 
+      Entry: 8
+      Data: 
   dialogueColor: {r: 0, g: 0, b: 0, a: 0}
   startingNode:
     dialogueText: 'How the... *sigh* I knew the code was too easy to guess.
@@ -284,6 +297,7 @@ MonoBehaviour:
       Part4: 2614750270
     tag: 
   hiddenProof: 0400000008000000
+  StickyNotes: []
   references:
     version: 2
     RefIds:
@@ -295,7 +309,6 @@ MonoBehaviour:
         responseText: '[I got the code from Oleg.]'
         nextNode:
           rid: 3046478613006778471
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 789.00006, y: -134.1084}
@@ -305,7 +318,6 @@ MonoBehaviour:
         responseText: '[Ilya was looking for you.]'
         nextNode:
           rid: 3046478613006778469
-        dialogueTopic: 
         m_conditions:
         - rid: 3046479097160532081
         alreadyDisplayed: 0
@@ -346,7 +358,6 @@ MonoBehaviour:
         responseText: '[You don''t seem to like him much.]'
         nextNode:
           rid: 3046479065253413041
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 1889.7, y: 406.8196}
@@ -384,7 +395,6 @@ MonoBehaviour:
         responseText: '[So... how''s... um... "the plan" going?]'
         nextNode:
           rid: 3046478613006778476
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 1822, y: -555.19995}
@@ -394,7 +404,6 @@ MonoBehaviour:
         responseText: '[Yes.. he asked me to get... um... "the thing".]'
         nextNode:
           rid: 3046478613006778480
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 1831, y: -284}
@@ -404,7 +413,6 @@ MonoBehaviour:
         responseText: '[Remind me: what were we doing again?]'
         nextNode:
           rid: 3046478613006778481
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 1805, y: -13}
@@ -441,7 +449,6 @@ MonoBehaviour:
         responseText: '[Good to know. (What are you plotting?)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3574.5005, y: -678.06415}
@@ -451,7 +458,6 @@ MonoBehaviour:
         responseText: '[Sorry, I just... might have... missed some details.]'
         nextNode:
           rid: 3046479065253413173
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3234.0005, y: 28.999996}
@@ -461,7 +467,6 @@ MonoBehaviour:
         responseText: '[Roger that. (Wait... still alive?)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3436, y: -284}
@@ -550,7 +555,6 @@ MonoBehaviour:
         responseText: '["This"? So you''re working right now?]'
         nextNode:
           rid: 3046479065253413043
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3335.9, y: 518.95}
@@ -583,7 +587,6 @@ MonoBehaviour:
         responseText: '[(What''s going on here...?)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 4539, y: 578}
@@ -593,7 +596,6 @@ MonoBehaviour:
         responseText: '[Why would I be any of those things?]'
         nextNode:
           rid: 3046479065253413047
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 740.99994, y: 506.39}
@@ -627,7 +629,6 @@ MonoBehaviour:
         responseText: '[Alright, sorry. (Wow... that was weirdly accurate.)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 1880, y: 620}
@@ -841,7 +842,6 @@ MonoBehaviour:
         responseText: '[If you say so. (What''s he up to...?)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 4511.6006, y: 57.30004}
@@ -878,7 +878,6 @@ MonoBehaviour:
         responseText: '[Ok, I''ll help.]'
         nextNode:
           rid: 3046479097160532093
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3970, y: -310}
@@ -888,7 +887,6 @@ MonoBehaviour:
         responseText: '[Can I meet your roommate then?]'
         nextNode:
           rid: 3046479097160532094
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 3970, y: -104}
@@ -945,7 +943,6 @@ MonoBehaviour:
         responseText: '[(I''m afraid to ask what they could "interrupt".)] '
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 4972, y: -440.28}
@@ -955,7 +952,6 @@ MonoBehaviour:
         responseText: '[Got it. (What''s wrong with his roommate?)]'
         nextNode:
           rid: -2
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 5095, y: -104}
@@ -965,7 +961,6 @@ MonoBehaviour:
         responseText: '[And that reward would be...?]'
         nextNode:
           rid: 3046479097160532108
-        dialogueTopic: 
         m_conditions: []
         alreadyDisplayed: 0
         editorPosition: {x: 2881.5, y: -164}

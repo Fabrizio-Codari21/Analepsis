@@ -1,5 +1,7 @@
 using Cysharp.Threading.Tasks;
 using System;
+using System.Collections.Generic;
+using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using TMPro;
@@ -20,6 +22,8 @@ public class FlashbackManager : Singleton<FlashbackManager>
     [SerializeField] private ItemEventChannel itemEvent;
     [SerializeField] private NoteEvent note;
     private Interactable _flashbackObject;
+    private List<Interactable> _spawnedObjects = new();
+    private List<List<Item>> _flashbackItems = new() { new List<Item>() };
     private Item _currentItem;
     DynamicText flashbackClueDisplay;
 
@@ -81,34 +85,43 @@ public class FlashbackManager : Singleton<FlashbackManager>
     private void SpawnFlashObject()
     {
         if(!_currentItem) return;
-        if (_flashbackObject) return;
+        if (!_flashbackItems[0].Contains(_currentItem))
+            _flashbackItems[0]?.Add(_currentItem);
         
-        var fb = _currentItem.flashbackInfo;
-        NotebookManager.Instance.UpdateFlashbackInfo(_currentItem,fb.info);
+        //if (_flashbackObject) return;
 
         foreach (var item in m_GoInFlashback)
         {
             item.SetActive(true);
         }
 
-        if (!fb.characterPrefab || !fb.key) return;
-
-        var t = TransformKeyManager.Instance.GetTransform(fb.key);
-
-        if (!t)
+        foreach (var item in _flashbackItems[0])
         {
-            Debug.LogError("No transform key found or not transform instance create, check plis");
-            return;
-        }
-        var position = t.position + fb.offset;
-        var rotation = t.rotation;
+            var fb = item.flashbackInfo;
+            NotebookManager.Instance.UpdateFlashbackInfo(item, fb.info);
 
-        _flashbackObject = Instantiate(fb.characterPrefab,position,rotation);
+            if (!fb.characterPrefab || !fb.key) return;
 
-        if (_flashbackObject.TryGetComponent<TextComponent>(out var textComponent))
-        {
-            textComponent.Init(fb.info);
+            var t = TransformKeyManager.Instance.GetTransform(fb.key);
+
+            if (!t)
+            {
+                Debug.LogError("No transform key found or not transform instance create, check plis");
+                return;
+            }
+            var position = t.position + fb.offset;
+            var rotation = t.rotation;
+
+            var flashbackObject = Instantiate(fb.characterPrefab, position, rotation);
+
+            if (flashbackObject.TryGetComponent<TextComponent>(out var textComponent))
+            {
+                textComponent.Init(fb.info);
+            }
+
+            _spawnedObjects.Add(flashbackObject);
         }
+
     }
 
 
@@ -121,11 +134,16 @@ public class FlashbackManager : Singleton<FlashbackManager>
             item.SetActive(false);
         }
 
-        if (!_currentItem?.flashbackInfo!?.characterPrefab) return;
+        if (_flashbackItems[0].Any(item => !item?.flashbackInfo!?.characterPrefab)) return;
 
-         Destroy(_flashbackObject?.gameObject);
-        _flashbackObject = null;
+        foreach (var item in _spawnedObjects)
+        {
+            Destroy(item?.gameObject);
+        }
+        
+        _spawnedObjects = new();      
         _currentItem = null;
+
     }
     private void FsmSetup()
     {
